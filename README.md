@@ -1,4 +1,4 @@
-# Hi, I'm Justin
+# Hello, I'm Justin
 
 I'm a computer science student (graduating May 2027) and a software engineering intern.
 At work I use AI coding agents to build features for a field service mobile app, and I
