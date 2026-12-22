@@ -7,12 +7,14 @@ technicians who use it. I also run the 400m hurdles.
 
 ## Projects
 
-- **[paper-trading-agent](https://github.com/jfebles3/paper-trading-agent)**: an AI agent
-  that paper-trades stocks. Claude proposes the trades, and plain Python rules decide
-  which ones actually go through.
+- **[trading-research](https://github.com/jfebles3/trading-research)**: a desktop app that
+  searches for futures trading rules and tries to prove each one wrong. Claude can suggest
+  rules, and plain Python tests them. No rule has passed yet, and it can't place orders.
 - **[recruiting-tracker](https://github.com/jfebles3/recruiting-tracker)**: a local web
   app I built to track coach emails, marks and deadlines during my track and field
   transfer process.
+- **[game-ai](https://github.com/jfebles3/game-ai)**: reinforcement learning agents that
+  learn to play games, built with PyTorch. Just started, with CartPole first.
 
 ## What I work with
 
